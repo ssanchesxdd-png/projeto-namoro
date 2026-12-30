@@ -1,0 +1,107 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--espaco-sm);
+  position: relative;
+  z-index: 2;
+}
+
+section {
+  min-height: 100vh;
+  padding: var(--espaco-lg) 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+body {
+  background: var(--azul-marinho);
+}
+
+.section-title {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--azul-claro);
+  text-align: center;
+  margin-bottom: var(--espaco-md);
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 20%;
+  right: 20%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--azul-ciano), transparent);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2rem;
+  font-family: var(--fonte-titulo);
+  font-size: 1.1rem;
+  border-radius: var(--borda-arredondada);
+  transition: var(--transicao-rapida);
+  cursor: pointer;
+  border: 2px solid;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-primary {
+  background: var(--azul-claro);
+  color: var(--azul-marinho);
+  border-color: var(--azul-claro);
+  box-shadow: var(--sombra-luminosa);
+}
+
+.btn-primary:hover {
+  background: var(--azul-ciano);
+  border-color: var(--azul-ciano);
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(100, 255, 218, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--azul-claro);
+  border-color: var(--azul-claro);
+}
+
+.btn-secondary:hover {
+  background: var(--azul-claro);
+  color: var(--azul-marinho);
+}
+
+.grid {
+  display: grid;
+  gap: var(--espaco-md);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Controle de utilidade */
+.hidden {
+  display: none !important;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

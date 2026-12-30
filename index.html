@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosso Pedido de Namoro</title>
+  <meta name="description" content="Uma experiência digital romântica para um pedido de namoro à distância">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- GSAP via CDN -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body><!-- Controle de música (fixo) -->
+  <button class="music-control" id="btn-musica" aria-label="Ativar/desativar música">♪</button>
+
+  <!-- ===== INTRO ===== -->
+  <section id="intro">
+    <div class="container intro-content">
+      <h1>Para você,<br>do outro lado da tela.</h1>
+      <p>Prepare o coração. Clique para começar nossa história.</p>
+      <button class="btn btn-primary" id="btn-comecar" style="opacity: 1; visibility: visible; display: inline-block;">Começar</button>
+    </div>
+  </section>
+
+  <!-- Overlay de transição -->
+  <div id="overlay-transicao" class="hidden"></div>
+
+  <!-- ===== REFERENCIAS ===== -->
+  <section id="referencias">
+    <div class="container">
+      <h2 class="section-title">Coisas que você gosta</h2>
+      <div class="referencias-grid">
+        <article class="card-ref fade-in">
+          <div class="img-placeholder">
+            <img data-src="assets/images/ref01titulo.jpg" alt="nos" loading="lazy">
+          </div>
+          <h3>Nos</h3>
+          
+        </article>
+        <article class="card-ref fade-in">
+          <div class="img-placeholder">
+            <img data-src="assets/images/ref02titulo.jpg" alt="Fernandinha" loading="lazy">
+          </div>
+          <h3>Fernandinha</h3>
+          
+        </article>
+        <article class="card-ref fade-in">
+          <div class="img-placeholder">
+            <img data-src="assets/images/ref03titulo.png" alt="chamadas" loading="lazy">
+          </div>
+          <h3>Chamadas</h3>
+          
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HISTORIA ===== -->
+  <section id="historia">
+    <div class="container">
+      <h2 class="section-title">Nossa história</h2>
+      <div class="timeline">
+        
+        <!-- Item 1: primeiraconversa -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-img">
+              <img id="img-historia-1" data-src="assets/images/primeiraconversa.png" alt="Primeira conversa">
+              <div class="placeholder-texto">Insira a foto primeiraconversa aqui</div>
+            </div>
+            <h3>Primeira conversa</h3>
+            <p class="sentimento" id="texto-sentimento-1">
+quando conversamos pela primeira vez, não imaginei que chegaríamos a onde estamos hoje, desde que nos conhecemos tudo aconteceu muito rápido eu dirie e mesmo assim foram momentos tão naturais que senti como se já te conhecesse há anos. Nunca achei que passaríamos de uma amizade, e com o tempo comecei a pensar em você quase que todos os dias a partir daqui e ate falei de você pra amigos (coisa que nunca tinha feito antes).
+              Desde aquela  Cada palavra sua parecia acender uma luz dentro de mim, e eu mal podia acreditar que alguém tão especial estivesse do outro lado da tela.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2: afastamento -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-img">
+              <img id="img-historia-2" data-src="assets/images/afastamento.png" alt="Afastamento">
+              <div class="placeholder-texto">Insira a foto afastamento aqui</div>
+            </div>
+            <h3>Afastamento</h3>
+            <p class="sentimento" id="texto-sentimento-2">
+Nessa fase, quando você se foi pensei que nunca mais falaria ou veria você novamente, mesmo triste com seu afastamento eu decidi que era melhor deixar pra la e quase que tirei você daquele perfil, mas por algum motivo eu simplesmente esqueci completamente dele, duas semanas depois você voltou e uma felicidade que eu sequer conseguia explicar tomou conta de mim e ai fomos nos aproximando mais e mais.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3: ciumes -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-img">
+              <img id="img-historia-3" data-src="assets/images/ciumes.png" alt="Ciúmes">
+              <div class="placeholder-texto">Insira a foto ciumes aqui</div>
+            </div>
+            <h3>Ciúmes</h3>
+            <p class="sentimento" id="texto-sentimento-3">
+a primeira vez que você demonstrou que gostava de mim e eu sequer tinha percebido, oque eu achava que era só estresse por achar chato eu ficar repetindo tantas e tantas vezes sobre as bb na verdade queria dizer muito mais e mais tarde quando você usou a mesma coisa contra mim eu entendi que era tarde demais pra se afastar de você e que o ciúmes que eu senti naquele momento significava uma coisa só. Que eu estava completamente apaixonado por você, garota.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4: call -->
+        <div class="timeline-item fade-in">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-img">
+              <img id="img-historia-4" data-src="assets/images/call.png" alt="Call">
+              <div class="placeholder-texto">Insira a foto call aqui</div>
+            </div>
+            <h3>Call</h3>
+            <p class="sentimento" id="texto-sentimento-4">
+essa, foi a nossa primeira call juntos e MEU DEUS que voz gostosa de se ouvir, ali marcava o inicio de tudo e de toda a nossa historia juntos como um casal de verdade
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARTA ===== -->
+  <section id="carta">
+    <div class="container carta-container">
+      <h2 class="section-title">Uma carta para você</h2>
+      <div class="carta-papel">
+        <div id="texto-carta">
+          Meu amor, te faço essa carta com todo o carinho e amor que consigo te dar somente com algumas palavras, cada parte desse site é uma pequena vontade de te demonstrar oque sinto e relembrar alguns de nossos momentos ate chegarmos aqui.
+Você chegou na minha vida e me mostrou que o amor pode vir mesmo num momento ruim e quando sequer há esperanças, você tem me mudado e graças a ti eu venho sendo e me esforçando ainda mais pra ser alguém melhor, mesmo com a distância e alguns desentendimentos, meus sentimentos por ti continuam o mesmo e ate mais fortes.
+Esse site é apenas o começo de tudo que eu quero e que vamos viver juntos. Quero você ao meu lado nos dias bons, ruins e até nos dias chatos, quero ter o beneficio de escolher você todos os dias. 
+        </div>
+        <div class="carta-assinatura" id="assinatura-carta">
+          Com todo o meu amor,<br>
+          <span id="nome-assinatura">Gabriel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PACTO ===== -->
+  <section id="pacto">
+    <div class="container pacto-container">
+      <div class="pacto-card">
+        <h3>Nosso pacto</h3>
+        <p id="texto-pacto">
+          Hoje é um dia importante porque por mais que estejamos namorando há quase dois meses, isso não significa que não possamos intensificar ainda mais oque temos. Uma vez você me disse que nossas almas estão juntas por pacto, e por que não tornar isso um pouco mais "oficial"? Só sei que, eu quero passar o resto da minha vida ao seu lado e eu não me importaria de ligar minha alma na sua se isso me garantir que fiquemos juntos independente de qualquer coisa, então Lia, você aceita? " 
+        </p>
+        <button class="btn btn-primary" id="btn-pacto">Aceito o pacto</button>
+        <div id="msg-pacto" style="margin-top: 1rem; color: var(--azul-claro); font-weight: 600; display: none;">
+          Pacto aceito com amor. 💙
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PEDIDO FINAL ===== -->
+  <section id="pedido-final">
+    <div class="container pedido-conteudo">
+      <h1>Quer namorar comigo?</h1>
+      <p>Ao distância ou pertinho, meu lugar é ao seu lado.</p>
+      <div class="botoes-final">
+        <button class="btn btn-primary" id="btn-sim">Sim</button>
+        <button class="btn btn-secondary" id="btn-nao">Não</button>
+      </div>
+      <div id="msg-final" class="hidden text-center" style="margin-top: 2rem;">
+        <p style="font-size: 2rem; color: var(--azul-claro);">Eu sabia! 💙</p>
+        <p style="color: var(--texto-principal);">Vamos começar nossa história oficial.</p>
+      </div>
+
+      <!-- Backup/restauração de sessão -->
+      <div id="area-sessao" style="margin-top: 2rem; padding: 1rem 1.25rem; border: 1px dashed var(--azul-claro); border-radius: 12px; background: rgba(100, 255, 218, 0.06);">
+        <h4 style="margin: 0 0 0.5rem 0; font-size: 0.95rem; color: var(--azul-claro);">💾 Backup da sessão</h4>
+        <p style="font-size: 0.82rem; margin: 0 0 0.75rem 0; color: var(--texto-secundario, var(--texto-principal)); opacity: 0.9;">
+          Salve seu progresso num arquivo para não perder se o navegador limpar os dados.
+        </p>
+        <button class="btn btn-secondary" id="btn-exportar-sessao" style="margin-right: 0.5rem;">Exportar sessão</button>
+        <button class="btn btn-secondary" id="btn-importar-sessao">Restaurar sessão</button>
+        <input type="file" id="input-importar-sessao" accept=".json" style="display: none;">
+      </div>
+    </div>
+    <div id="confete"></div>
+  </section>
+
+  <!-- JavaScript -->
+  <script type="module" src="js/main.js"></script>
+
+/* TLGD LOGIN SCREEN */
+.login-screen{
+  position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,#1a0a2e 0%,#2d1b4e 50%,#4a2c6a 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:9999;overflow:hidden
+}.login-container{
+  background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:40px 50px;text-align:center;box-shadow:0 0 50px rgba(0,0,0,0.5);width:90%;max-width:400px
+}.login-container h1{color:#fff;font-size:2.5rem;font-weight:300;letter-spacing:4px;margin-bottom:10px;text-shadow:0 2px 10px rgba(0,0,0,0.3)}
+.login-container p{color:rgba(255,255,255,0.5);font-size:1rem;margin-bottom:30px}
+
+.login-form .nickname-input{font-family:"Comic Sans MS",cursive,sans-serif}
+.login-form .date-input{text-align:center}
+.login-btn{width:100%;padding:15px;background:linear-gradient(135deg,#ff6b6b 0,#ff8c42 100%);border:none;border-radius:10px;color:white;font-size:1.2rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s}
+.login-btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(255,107,107,0.4)}
+.login-btn:focus{outline:2px solid #fff;outline-offset:2px}
+.welcome-banner{
+  position:fixed;top:0;left:0;width:100%;background:linear-gradient(135deg,#ff6b6b 0,#ff8c42 100%);color:white;padding:20px;text-align:center;z-index:9998;box-shadow:0 2px 10px rgba(0,0,0,0.2);display:none
+}.welcome-banner .nickname{font-weight:bold;font-size:1.2rem}.welcome-banner .date{font-size:0.9rem;opacity:0.9}
+.floating{animation:float 6s ease-in-out infinite}
+@keyframes float{from{transform:translateY(0px)}to{transform:translateY(-20px)}}
+
+document.addEventListener('DOMContentLoaded', function() {
+  var loggedNickname = localStorage.getItem('tlgdNickname');
+  var loggedDate = localStorage.getItem('tlgdDate');
+  var loginScreen = document.getElementById('loginScreen');
+  var welcomeBanner = document.getElementById('welcomeBanner');
+  var loginForm = document.getElementById('loginForm');
+  
+  if (loggedNickname && loggedDate) {
+    loginScreen.style.display = 'none';
+    welcomeBanner.style.display = 'block';
+    document.querySelector('.nickname').textContent = loggedNickname;
+    document.querySelector('.date').textContent = loggedDate;
+  }
+  
+  loginForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var nickname = document.getElementById('nickname').value.trim();
+    var date = document.getElementById('date').value || '10/10/2026';
+    if (nickname) {
+      localStorage.setItem('tlgdNickname', nickname);
+      localStorage.setItem('tlgdDate', date);
+      loginScreen.style.display = 'none';
+      welcomeBanner.style.display = 'block';
+      document.querySelector('.nickname').textContent = nickname;
+      document.querySelector('.date').textContent = date;
+      celebrateLogin();
+    }
+  });
+  
+  function celebrateLogin() {
+    var colors = ['#ff6b6b', '#ff8c42', '#4ecdc4', '#ffe66d'];
+    var container = document.body;
+    for (var i = 0; i < 50; i++) {
+      var confetti = document.createElement('div');
+      confetti.style.cssText = 'position:fixed;width:10px;height:10px;background:' + colors[Math.floor(Math.random * colors.length)] + ';left:' + (Math.random() * 100) + '%;top:-10px;z-index:9999;pointer-events:none;animation:fall 3s ease-out forwards';
+      container.appendChild(confetti);
+      setTimeout(function() { confetti.remove(); }, 3000);
+    }
+    if (!document.getElementById('confetti-style')) {
+      var style = document.createElement('style');
+      style.id = 'confetti-style';
+      style.textContent = '@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}';
+      document.head.appendChild(style);
+    }
+  }
+};
+
+/* TLGD AUTH SCREEN */
+.auth-screen{
+  position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,#1a0a2e 0%,#2d1b4e 50%,#4a2c6a 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;z-index:9999;overflow:hidden
+}.auth-container{
+  background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:40px 50px;text-align:center;box-shadow:0 0 50px rgba(0,0,0,0.5);width:90%;max-width:400px
+}.auth-container h1{color:#fff;font-size:2.5rem;font-weight:300;letter-spacing:4px;margin-bottom:10px;text-shadow:0 2px 10px rgba(0,0,0,0.3)}
+.auth-container p{color:rgba(255,255,255,0.5);font-size:1rem;margin-bottom:30px}
+.auth-container p.error{color:#ff6b6b;margin-bottom:20px;font-size:0.9rem}
+.nickname-input,.date-input{
+  width:100%;padding:15px 20px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:10px;margin-bottom:20px;color:#fff;font-size:1rem;outline:none;transition:all 0.3s ease
+}.nickname-input::placeholder,.date-input::placeholder{color:rgba(255,255,255,0.4)}
+.nickname-input:focus,.date-input:focus{border-color:#ffd700;background:rgba(255,255,255,0.15)}
+.nickname-input{font-family:"Comic Sans MS",cursive,sans-serif}
+.auth-btn{width:100%;padding:15px;background:linear-gradient(135deg,#ff6b6b 0,#ff8c42 100%);border:none;border-radius:10px;color:white;font-size:1.2rem;font-weight:600;text-transform:uppercase;letter-spacing:2px;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;margin-top:10px}
+.auth-btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(255,107,107,0.4)}
+.auth-btn:focus{outline:2px solid #fff;outline-offset:2px}
+
+.welcome-banner{
+  position:fixed;top:0;left:0;width:100%;background:linear-gradient(135deg,#4ecdc4 0,#ffe66d 100%);color:#1a0a2e;padding:20px;text-align:center;z-index:9998;box-shadow:0 2px 10px rgba(0,0,0,0.2);display:none;margin-top:20px
+}.welcome-banner .nickname{font-weight:bold;font-size:1.5rem}.welcome-banner .date{font-size:1.1rem}
+
+// TLGD Authentication
+var tlgdLoggedIn = localStorage.getItem('tlgdLoggedIn');
+var loginScreen = document.querySelector('.auth-screen');
+var mainContent = document.querySelector('main');
+
+if (tlgdLoggedIn === 'true') {
+  // Already logged in, show main content, hide login
+  if (loginScreen) loginScreen.style.display = 'none';
+  if (mainContent) mainContent.style.display = 'block';
+} else {
+  // Show login screen
+  if (loginScreen) loginScreen.style.display = 'block';
+  if (mainContent) mainContent.style.display = 'none';
+}
+
+// Handle login form
+var loginForm = document.getElementById('authForm');
+if (loginForm) {
+  loginForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var nickname = document.getElementById('nickname').value.trim();
+    var date = document.getElementById('date').value;
+    
+    // Check credentials
+    if (nickname === 'Carino' && date === '10/10/2026') {
+      // Correct credentials!
+      localStorage.setItem('tlgdLoggedIn', 'true');
+      localStorage.setItem('tlgdNickname', 'Carino');
+      localStorage.setItem('tlgdDate', '10/10/2026');
+      
+      // Hide login, show main content with celebration
+      if (loginScreen) loginScreen.style.display = 'none';
+      if (mainContent) mainContent.style.display = 'block';
+      
+      // Confetti celebration
+      celebrateSuccess();
+    } else {
+      // Wrong credentials - show error
+      var errorEl = document.querySelector('.auth-container p.error');
+      if (!errorEl) {
+        var p = document.createElement('p');
+        p.className = 'error';
+        p.textContent = 'Senha ou apelido incorretos. Tente novamente!';
+        document.querySelector('.auth-container').appendChild(p);
+      }
+      document.getElementById('nickname').value = '';
+      document.getElementById('date').value = '';
+    }
+  });
+}
+
+function celebrateSuccess() {
+  var colors = ['#ff6b6b', '#ff8c42', '#4ecdc4', '#ffe66d'];
+  var container = document.body;
+  for (var i = 0; i < 50; i++) {
+    var confetti = document.createElement('div');
+    confetti.style.cssText = 'position:fixed;width:10px;height:10px;background:' + colors[Math.floor(Math.random * colors.length)] + ';left:' + (Math.random() * 100) + '%;top:-10px;z-index:9999;pointer-events:none;animation:fall 3s ease-out forwards';
+    container.appendChild(confetti);
+    setTimeout(function() { confetti.remove(); }, 3000);
+  }
+  if (!document.getElementById('confetti-style')) {
+    var style = document.createElement('style');
+    style.id = 'confetti-style';
+    style.textContent = '@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}';
+    document.head.appendChild(style);
+  }
+}
+</body>
+</html>

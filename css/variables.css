@@ -1,0 +1,41 @@
+:root {
+  /* Paleta Azul-Marinho, Azul-Claro, Tons Luminosos */
+  --azul-marinho: #0a192f;
+  --azul-marinho-escuro: #071426;
+  --azul-medio: #1d3557;
+  --azul-claro: #a8dadc;
+  --azul-ciano: #64ffda;
+  --azul-luminoso: #e6f3ff;
+  --branco: #ffffff;
+  --texto-principal: #f1faee;
+  --texto-secundario: #b8d4e3;
+  --destaque: #ffd700;
+
+  /* Tipografia */
+  --fonte-titulo: 'Playfair Display', serif;
+  --fonte-corpo: 'Inter', sans-serif;
+
+  /* Espaçamentos */
+  --espaco-xs: 0.5rem;
+  --espaco-sm: 1rem;
+  --espaco-md: 2rem;
+  --espaco-lg: 4rem;
+  --espaco-xl: 6rem;
+
+  /* Transições */
+  --transicao-suave: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  --transicao-rapida: 0.3s ease;
+
+  /* Bordas */
+  --borda-arredondada: 20px;
+  --borda-circular: 50%;
+
+  /* Sombras */
+  --sombra-suave: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --sombra-luminosa: 0 0 20px rgba(100, 255, 218, 0.15);
+
+  /* Vidro (glassmorphism) */
+  --vidro-fundo: rgba(255, 255, 255, 0.04);
+  --vidro-borda: rgba(255, 255, 255, 0.08);
+  --vidro-blur: blur(12px) saturate(1.2);
+}

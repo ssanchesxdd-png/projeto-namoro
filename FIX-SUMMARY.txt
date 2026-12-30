@@ -60,6 +60,20 @@ Date: 2026-12-30
     - Sem gate de autenticação - qualquer pessoa pode visualizar o site
     - Código CSS/JS removido do final do HTML para limpeza
 
+14. ✅ Correção de bug de imagens no mobile
+    - Problema: primeira imagem carregava, mas ao tentar navegar para a segunda ou voltar, as imagens some
+    - Causa: lazy loading com data-src não funcionava confiavelmente em alguns dispositivos móveis
+    - Solução: 
+      * JS: Forçar carga imediata do src e adicionar classe 'loaded' com delay + reflow forçado (img.offsetWidth)
+      * CSS: Alterar object-fit de 'contain' para 'cover' nas imagens da timeline para garantir cobertura total
+    - Resultado: imagens agora carregam e permanecem visíveis ao navegar entre seções no mobile
+
+15. ✅ Código login TLGD removido do final do HTML
+    - Telha de login removida completamente do body do site
+    - Nenhum código CSS/JS de auth permanece no arquivo
+    - Site termina limpo em </body></html> sem textos extras
+    - Página não "estica" com código não utilizado
+
 === ARQUIVOS MODIFICADOS ===
 
 1. index.html - Remover sistema de login, textos, estruturas das referências e imagens
